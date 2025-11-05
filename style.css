@@ -1,0 +1,15 @@
+*{
+    padding: 0;
+margin: 0;
+background-color: #1a1a1a ;
+}
+
+
+
+li a{
+    color: aliceblue;
+    text-decoration: none;/*faz um comentario */
+font-size: 20px; /*tamanho da fonte*/
+}
+
+
